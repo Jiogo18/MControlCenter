@@ -116,18 +116,6 @@
         <translation>rpm</translation>
     </message>
     <message>
-        <source>Couldn&apos;t connect to UPower to get charger status.
-Make sure that UPower is installed and running then restart the app.</source>
-        <translation>无法连接 UPower 获取充电器状态。
-确保 UPower 已被安装及启动再重启此软件。</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t connect to Power Profiles Daemon.
-Make sure that either Power Profiles Daemon or TuneD is installed and restart the app.</source>
-        <translation>无法连接 Power Profiles Daemon。
-确保 Power Profiles Daemon 或 TuneD 已被安装并重启此软件。</translation>
-    </message>
-    <message>
         <source>Mode</source>
         <translation>模式</translation>
     </message>
@@ -168,16 +156,18 @@ Make sure that either Power Profiles Daemon or TuneD is installed and restart th
         <translation>高级（手动）</translation>
     </message>
     <message>
+        <source>Couldn&apos;t connect to UPower to get charger status.
+Make sure that UPower is installed and running then restart the system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Couldn&apos;t connect to Power Profiles Daemon.
+Make sure that either Power Profiles Daemon or TuneD is installed and restart the system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Cooling</source>
         <translation>冷却选项</translation>
-    </message>
-    <message>
-        <source>Fan 1 speed</source>
-        <translation>风扇 1 转速</translation>
-    </message>
-    <message>
-        <source>Fan 2 speed</source>
-        <translation>风扇 2 转速</translation>
     </message>
     <message>
         <source>Reset</source>
@@ -230,6 +220,14 @@ Make sure that either Power Profiles Daemon or TuneD is installed and restart th
     <message>
         <source>Automatic Profile Switching</source>
         <translation>自动变档</translation>
+    </message>
+    <message>
+        <source>CPU Fan</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GPU Fan</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Keyboard</source>
